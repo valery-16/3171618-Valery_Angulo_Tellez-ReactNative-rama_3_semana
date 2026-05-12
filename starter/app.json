@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "NatureGlampingApp",
+    "slug": "week03-navigation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0d1117",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0d1117"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.bootcamp.week03navigation"
+    },
+    "android": {
+      "package": "dev.bootcamp.week03navigation"
+    },
+    "plugins": [],
+    "newArchEnabled": true
+  }
+}
